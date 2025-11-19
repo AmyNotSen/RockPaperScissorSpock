@@ -1,6 +1,6 @@
 
 ## Learning Objectives
-You will gain a deeper understanding of OOP principles, specifically: inheritance, abstract classes (& polymorphism, see L20, _can also be solved without!_).
+gain a deeper understanding of OOP principles, specifically: inheritance, abstract classes.
 
 ### Problem
 **Rock-Paper-Scissors-Lizard-Spock** was invented by Sam Kass and Karen Bryla as a version of the classic selection method game Rock-Paper-Scissors that features **two** additional gestures: the **lizard** 🦎 (_hand as a sock-puppet-like mouth_) and Spock 🖖 (_Star Trek Vulcan salute_).
@@ -8,12 +8,7 @@ You will gain a deeper understanding of OOP principles, specifically: inheritanc
 It's very simple:
 Scissors cuts paper, paper covers rock, rock crushes Lizard, Lizard poisons Spock, Spock smashes scissors, scissors decapitates Lizard, Lizard eats paper, paper disproves Spock, Spock vaporizes rock, and (as it always has) rock crushes scissors.
 
-### Your task
-Your task is to implement this game in Java as a text-based game.
-
-You can find and download the code template here.
-
-## The Game
+# The Game
 
 The game allows a human player to play against a computer player.
 
@@ -60,6 +55,5 @@ Hence, the following rules can be derived:
 
 ### Important Considerations & Hints
 
-- **Make sure to follow object-oriented principles!**
 - History of the game: http://www.samkass.com/theories/RPSSL.html
 
